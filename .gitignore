@@ -1,0 +1,14 @@
+# Student data. Do not commit real rosters, submissions or groups.
+roster.csv
+student_resolution_key.csv
+submissions*.zip
+token.txt
+feedback[0-9]*.zip
+feedback[0-9]*.csv
+feedback_corrections.csv
+feedback_files/
+feedback_reports/
+feedback_sent_log.csv
+peer_feedback_groups_*/
+debug_output_*/
+__pycache__/
